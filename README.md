@@ -9,7 +9,6 @@ I've been fascinated by technology since I was a kid — from building my own pr
 I enjoy building practical tools that solve real problems: I've worked on frontend and backend projects integrating APIs like PayPal and Google Authenticator, and recently built a full event tech stack for a wedding — automated WhatsApp invites, QR-code check-in, and real-time Firebase tracking.
 
 * 🌍  Based in Stockholm, Sweden
-* 🖥️  Portfolio: [oiseomon.com](http://www.oiseomon.com)
 * ✉️  Reach me at [oisezobor@gmail.com](mailto:oisezobor@gmail.com)
 * 🤝  Open to collaborating on interesting projects
 * ⚡  When I was a kid, I created my own Power Rangers series — but shhhh

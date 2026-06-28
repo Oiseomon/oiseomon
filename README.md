@@ -20,6 +20,7 @@ I enjoy building practical tools that solve real problems: I've worked on fronte
 
 | Project | What it does |
 |---------|-------------|
+| [Wedding QR Generator](https://github.com/Oiseomon/wedding-qr-generator) | Offline browser app — upload an Excel guest list, generate unique QR codes per guest, download as a ZIP or Firebase-ready JSON. No install, no server |
 | [Wedding E-Invite Sender](https://github.com/Oiseomon/wedding-einvite-sender) | Node.js automation that sends personalised WhatsApp invitations to 100+ guests — with mobile and PC manual helpers |
 | [Wedding QR Check-in App](https://github.com/Oiseomon/checkin-app) | PWA for real-time guest check-in via QR codes, backed by Firebase Realtime Database. Runs on any phone browser, no install needed |
 
